@@ -7,7 +7,6 @@ and turn ideas into practical solutions. My work focuses on backend
 engineering, API design, integrations, and building maintainable
 applications that scale.
 
-[![GitHub](https://img.shields.io/badge/GitHub-SyedAnas26-181717?style=flat-square&logo=github)](https://github.com/SyedAnas26)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/syed-anas-ahmed-826a9b1ba)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:syedanas2607@gmail.com)
 
