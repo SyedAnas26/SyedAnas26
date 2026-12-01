@@ -52,25 +52,21 @@ applications that scale.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## GitHub
+## GitHub Activity
 
-```{=html}
-<p align="left">
-```
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=SyedAnas26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Syed Anas's GitHub stats" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedAnas26&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />`{=html}
-```{=html}
-</p>
-```
+![Syed Anas's GitHub
+stats](https://github-readme-stats.vercel.app/api?username=SyedAnas26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
+
+![Most used
+languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SyedAnas26&layout=compact&hide_border=true&theme=transparent)
 
 ------------------------------------------------------------------------
 
-### Let's connect
+## Let's Connect
 
 -   **LinkedIn:**
     [syed-anas-ahmed](https://linkedin.com/in/syed-anas-ahmed-826a9b1ba)
 -   **Email:** <syedanas2607@gmail.com>
 -   **GitHub:** [@SyedAnas26](https://github.com/SyedAnas26)
 
-`<sub>`{=html}Curious by nature. Practical by design. Always
-building.`</sub>`{=html}
+*Curious by nature. Practical by design. Always building.*
