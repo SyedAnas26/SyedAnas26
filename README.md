@@ -52,16 +52,6 @@ applications that scale.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## GitHub Activity
-
-![Syed Anas's GitHub
-stats](https://github-readme-stats.vercel.app/api?username=SyedAnas26&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-
-![Most used
-languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SyedAnas26&layout=compact&hide_border=true&theme=transparent)
-
-------------------------------------------------------------------------
-
 ## Let's Connect
 
 -   **LinkedIn:**
